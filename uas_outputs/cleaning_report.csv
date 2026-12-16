@@ -1,0 +1,7 @@
+Tahap,Jumlah baris,Dibuang
+Data mentah,203787,
+Buang rating 3,196714,7073.0
+Buang teks kosong/<10 karakter,94601,102113.0
+Buang clientType tidak dikenal,94601,0.0
+Buang duplikat,89530,5071.0
+Silver (siap model),89530,

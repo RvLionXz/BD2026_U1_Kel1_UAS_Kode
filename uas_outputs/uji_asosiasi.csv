@@ -1,0 +1,4 @@
+uji,n,chi2,df,p_value,cramers_v,signifikan_0.05
+rating_1_5_vs_clientType,203787,6527.05,16,0,0.0895,True
+rating_1245_vs_clientType,196714,5361.21,12,0,0.0953,True
+label_sentiment_vs_clientType_silver,89530,1268.56,4,2.18083e-273,0.119,True

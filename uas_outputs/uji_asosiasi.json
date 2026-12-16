@@ -1,0 +1,221 @@
+{
+  "bronze_n": 203787,
+  "silver_n": 89530,
+  "valid_client": [
+    "androidApp",
+    "iosApp",
+    "desktop",
+    "mobile",
+    "mobile-app"
+  ],
+  "tests": {
+    "rating_1_5_vs_clientType": {
+      "n": 203787,
+      "chi2": 6527.05,
+      "df": 16,
+      "p_value": 0.0,
+      "cramers_v": 0.0895,
+      "significant_0.05": true
+    },
+    "rating_1245_vs_clientType": {
+      "n": 196714,
+      "chi2": 5361.21,
+      "df": 12,
+      "p_value": 0.0,
+      "cramers_v": 0.0953,
+      "significant_0.05": true
+    },
+    "label_sentiment_vs_clientType_silver": {
+      "n": 89530,
+      "chi2": 1268.56,
+      "df": 4,
+      "p_value": 2.1808339662518518e-273,
+      "cramers_v": 0.119,
+      "significant_0.05": true
+    }
+  },
+  "silver_positive_rate_by_device": {
+    "androidApp": 0.9168,
+    "iosApp": 0.8866,
+    "desktop": 0.8897,
+    "mobile": 0.8513,
+    "mobile-app": 0.7767
+  },
+  "silver_n_by_device": {
+    "androidApp": 67936,
+    "iosApp": 3447,
+    "desktop": 8066,
+    "mobile": 4753,
+    "mobile-app": 5328
+  },
+  "accuracy_by_device_wilson95": {
+    "NaiveBayes": {
+      "androidApp": {
+        "n": 13425,
+        "accuracy": 0.9458,
+        "ci95": [
+          0.9419,
+          0.9495
+        ]
+      },
+      "desktop": {
+        "n": 1621,
+        "accuracy": 0.9402,
+        "ci95": [
+          0.9275,
+          0.9507
+        ]
+      },
+      "iosApp": {
+        "n": 689,
+        "accuracy": 0.9492,
+        "ci95": [
+          0.9302,
+          0.9633
+        ]
+      },
+      "mobile": {
+        "n": 902,
+        "accuracy": 0.918,
+        "ci95": [
+          0.8982,
+          0.9341
+        ]
+      },
+      "mobile-app": {
+        "n": 1077,
+        "accuracy": 0.8839,
+        "ci95": [
+          0.8634,
+          0.9017
+        ]
+      }
+    },
+    "LogisticRegression": {
+      "androidApp": {
+        "n": 13425,
+        "accuracy": 0.9794,
+        "ci95": [
+          0.9768,
+          0.9816
+        ]
+      },
+      "desktop": {
+        "n": 1621,
+        "accuracy": 0.9741,
+        "ci95": [
+          0.9652,
+          0.9808
+        ]
+      },
+      "iosApp": {
+        "n": 689,
+        "accuracy": 0.9855,
+        "ci95": [
+          0.9735,
+          0.9921
+        ]
+      },
+      "mobile": {
+        "n": 902,
+        "accuracy": 0.9734,
+        "ci95": [
+          0.9607,
+          0.9821
+        ]
+      },
+      "mobile-app": {
+        "n": 1077,
+        "accuracy": 0.9656,
+        "ci95": [
+          0.953,
+          0.975
+        ]
+      }
+    },
+    "RandomForest": {
+      "androidApp": {
+        "n": 13425,
+        "accuracy": 0.9173,
+        "ci95": [
+          0.9125,
+          0.9219
+        ]
+      },
+      "desktop": {
+        "n": 1621,
+        "accuracy": 0.892,
+        "ci95": [
+          0.876,
+          0.9062
+        ]
+      },
+      "iosApp": {
+        "n": 689,
+        "accuracy": 0.8752,
+        "ci95": [
+          0.8484,
+          0.8978
+        ]
+      },
+      "mobile": {
+        "n": 902,
+        "accuracy": 0.8381,
+        "ci95": [
+          0.8127,
+          0.8607
+        ]
+      },
+      "mobile-app": {
+        "n": 1077,
+        "accuracy": 0.7772,
+        "ci95": [
+          0.7513,
+          0.801
+        ]
+      }
+    },
+    "LinearSVC": {
+      "androidApp": {
+        "n": 13425,
+        "accuracy": 0.9692,
+        "ci95": [
+          0.9661,
+          0.972
+        ]
+      },
+      "desktop": {
+        "n": 1621,
+        "accuracy": 0.9568,
+        "ci95": [
+          0.9458,
+          0.9657
+        ]
+      },
+      "iosApp": {
+        "n": 689,
+        "accuracy": 0.9652,
+        "ci95": [
+          0.9487,
+          0.9765
+        ]
+      },
+      "mobile": {
+        "n": 902,
+        "accuracy": 0.9479,
+        "ci95": [
+          0.9314,
+          0.9606
+        ]
+      },
+      "mobile-app": {
+        "n": 1077,
+        "accuracy": 0.9285,
+        "ci95": [
+          0.9115,
+          0.9424
+        ]
+      }
+    }
+  }
+}

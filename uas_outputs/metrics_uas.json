@@ -1,0 +1,69 @@
+{
+  "rows_raw": 203787,
+  "rows_silver": 89530,
+  "train": 71816,
+  "test": 17714,
+  "feature_seconds": 12.1,
+  "num_features": 65536,
+  "spark": "4.0.5",
+  "python": "3.13.18",
+  "java": "openjdk version \"21.0.13.1\" 2026-11-17",
+  "models": [
+    {
+      "model": "NaiveBayes",
+      "accuracy": 0.9403,
+      "f1_w": 0.9442,
+      "precision_w": 0.9522,
+      "recall_w": 0.9403,
+      "roc_auc": 0.6792,
+      "pr_auc": 0.945,
+      "f1_pos": 0.9662,
+      "f1_neg": 0.7443,
+      "train_seconds": 26.7,
+      "val_f1": 0.9451,
+      "best_params": "{\"smoothing\": \"1.0\"}"
+    },
+    {
+      "model": "LogisticRegression",
+      "accuracy": 0.978,
+      "f1_w": 0.978,
+      "precision_w": 0.978,
+      "recall_w": 0.978,
+      "roc_auc": 0.9822,
+      "pr_auc": 0.9964,
+      "f1_pos": 0.9878,
+      "f1_neg": 0.889,
+      "train_seconds": 155.9,
+      "val_f1": 0.9701,
+      "best_params": "{\"regParam\": \"0.01\"}"
+    },
+    {
+      "model": "RandomForest",
+      "accuracy": 0.9008,
+      "f1_w": 0.8538,
+      "precision_w": 0.8115,
+      "recall_w": 0.9008,
+      "roc_auc": 0.8051,
+      "pr_auc": 0.9733,
+      "f1_pos": 0.9478,
+      "f1_neg": 0.0,
+      "train_seconds": 842.4,
+      "val_f1": 0.8478,
+      "best_params": "{\"numTrees\": \"30\"}"
+    },
+    {
+      "model": "LinearSVC",
+      "accuracy": 0.9643,
+      "f1_w": 0.9629,
+      "precision_w": 0.9629,
+      "recall_w": 0.9643,
+      "roc_auc": 0.9765,
+      "pr_auc": 0.9965,
+      "f1_pos": 0.9804,
+      "f1_neg": 0.804,
+      "train_seconds": 222.7,
+      "val_f1": 0.9585,
+      "best_params": "{\"regParam\": \"0.01\"}"
+    }
+  ]
+}

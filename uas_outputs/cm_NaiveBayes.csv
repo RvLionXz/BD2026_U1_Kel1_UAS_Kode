@@ -1,0 +1,5 @@
+label,prediction,count,model
+0.0,1.0,217,NaiveBayes
+1.0,1.0,15116,NaiveBayes
+1.0,0.0,841,NaiveBayes
+0.0,0.0,1540,NaiveBayes

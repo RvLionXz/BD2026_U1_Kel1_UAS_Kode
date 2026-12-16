@@ -1,0 +1,2 @@
+model,text_share,client_share,top_indices
+RandomForest,0.9964,0.0036,"56026,54131,32039,13828,24890,5153,61621,42247,58498,24579"
