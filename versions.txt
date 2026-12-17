@@ -1,0 +1,7 @@
+Daftar versi library lingkungan eksperimen:
+- Python  : 3.13.18
+- PySpark : 4.0.5
+- Java    : OpenJDK 21.0.13.1
+- Platform: Google Colab, 2 core, local[*]
+- spark.sql.shuffle.partitions: 8
+- Seed    : 42

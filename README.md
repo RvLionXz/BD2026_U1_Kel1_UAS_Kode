@@ -61,6 +61,7 @@ MyDrive/BigData-Lazada/20191002-reviews.csv
 ├── uji_asosiasi.py          # Chi-square, Cramér's V, Wilson 95% CI
 ├── make_figures.py          # Grafik ROC, PR, perangkat, dan benchmark
 ├── requirements.txt
+├── versions.txt             # versi Python, PySpark, Java
 ├── uas_outputs/             # 23 berkas hasil eksperimen final
 └── figures/                 # 4 gambar untuk laporan
 ```
